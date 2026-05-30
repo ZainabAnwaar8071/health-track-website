@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - Health Tracker</title>
+    <link rel="stylesheet" href="fp.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-card i {
+            font-size: 3rem;
+            color: #4CAF50;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .feature-card p {
+            color: #666;
+            font-size: 1rem;
+        }
+
+        /* Footer Styling */
+        #footer {
+            background: #343a40;
+            color: #fff;
+            padding: 40px 0;
+        }
+
+        #footer h3, #footer h4 {
+            color: #fff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        #footer p {
+            margin: 0;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .footer-top {
+            padding: 40px 0;
+        }
+
+        .footer-info .social-links a {
+            color: #fff;
+            font-size: 18px;
+            margin-right: 10px;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+
+        .footer-info .social-links a:hover {
+            color: #eb5d5d;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li i {
+            color: #ff5722;
+            margin-right: 5px;
+        }
+
+        .footer-links ul li a {
+            text-decoration: none;
+            color: #ddd;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            color: #ff5722;
+        }
+
+        
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+
+        /* footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        } */
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Health Tracker</h1>
+        <p>Features That Empower Your Fitness Journey</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="experts.html">Experts</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Features</h2>
+            <p>Discover the tools and services we offer to help you achieve your health and fitness goals.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Track Progress</h3>
+                <p>Monitor your daily activities, calorie intake, and overall health statistics in real time.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fas fa-utensils"></i>
+                <h3>Personalized Diet Plans</h3>
+                <p>Get customized meal plans tailored to your dietary preferences and health goals.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fas fa-heartbeat"></i>
+                <h3>Health Insights</h3>
+                <p>Access detailed reports and analytics to stay on top of your health trends.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Schedule Appointments</h3>
+                <p>Easily book consultations with professional dietitians and fitness experts.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fas fa-bicycle"></i>
+                <h3>Workout Routines</h3>
+                <p>Follow expert-designed workout plans that suit your fitness level and lifestyle.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Mobile Friendly</h3>
+                <p>Enjoy a seamless experience across all your devices, anytime, anywhere.</p>
+            </div>
+        </div>
+    </div>
+
+<!-- FOOTER SECTION -->
+<footer id="footer">
+    <div class="footer-top">
+        <div class="container">
+            <div class="row">
+                <!-- Footer Info -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-info">
+                        <h3>Fit Track</h3>
+                        <p>
+                            University of Agriculture Jail Road Faisalabad, 38000, Pakistan<br>
+                            <strong>Phone:</strong> +92 3451770157<br>
+                            <strong>Email:</strong> healthtracking@example.com
+                        </p>
+                        <div class="social-links mt-3">
+                            <a href="#"><i class="bx bx-facebook"></i></a>
+                            <a href="#"><i class="bx bx-instagram"></i></a>
+                            <a href="#"><i class="bx bx-twitter"></i></a>
+                            <a href="#"><i class="bx bx-skype"></i></a>
+                            <a href="#"><i class="bx bx-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Useful Links -->
+                <div class="col-lg-2 col-md-6 footer-links">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="about.html">About</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="features.html">Features</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="experts.html">Experts</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Our Services -->
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Calorie Tracker</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Fitness Planner</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Nutritional Guidance</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Hydration Tracker</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Step Counter</a></li>
+                    </ul>
+                </div>
+
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="copyright">
+            &copy; Copyright <strong><span>Fit Track</span></strong>. All Rights Reserved.
+        </div>
+        <div class="credits">
+            Designed by <a href="#">ZA</a>
+        </div>
+    </div>
+</footer>
+
+
+    <!-- END OF FOOTER SECTION -->
+
+
+    <!-- Font Awesome Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

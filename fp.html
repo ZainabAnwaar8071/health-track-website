@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Tracking Website</title>
+    <link rel="stylesheet" href="fp.css">
+</head>
+<body>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(to right, #4caf50, #2196f3);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1rem;
+            font-weight: 500;
+        }
+
+        .hero {
+            background: url('image/s4.jpg') center/cover no-repeat;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            margin-bottom: 2rem;
+        }
+
+        .hero button {
+            background-color: #4caf50;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #43a047;
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .feature {
+            background-color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            flex: 1;
+        }
+
+        .feature h3 {
+            margin-bottom: 1rem;
+        }
+        
+        /* Footer */
+        /* Footer Styling */
+        #footer {
+            background: #343a40;
+            color: #fff;
+            padding: 40px 0;
+        }
+
+        #footer h3, #footer h4 {
+            color: #fff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        #footer p {
+            margin: 0;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .footer-top {
+            padding: 40px 0;
+        }
+
+        .footer-info .social-links a {
+            color: #fff;
+            font-size: 18px;
+            margin-right: 10px;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+
+        .footer-info .social-links a:hover {
+            color: #eb5d5d;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li i {
+            color: #ff5722;
+            margin-right: 5px;
+        }
+
+        .footer-links ul li a {
+            text-decoration: none;
+            color: #ddd;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            color: #ff5722;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+
+    
+    </style>
+</head>
+
+<body>
+<!-- HEADER SECTION -->
+<header id="header">
+        <div class="container">
+            <div class="navbar">
+                <h1>HealthTrack</h1>
+                <nav>
+                    <a href="home.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="features.html">Features</a>
+                    <a href="experts.html">Experts</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+        </div>
+</header>
+
+    <div class="hero">
+        <div class="container">
+            <h1>Track Your Health, Achieve Your Goals</h1>
+            <h3>Empower yourself to live a healthier and happier life.</h3>
+            <p>Every journey begins with a single step. Start today!</p>
+            <a href="http://localhost/website/contact.php"><button>Get Started</button></a>
+        </div>
+    </div>
+
+    <section class="features" id="features">
+        <div class="container">
+            <div class="features">
+                <div class="feature">
+                    <h3>Step Tracking</h3>
+                    <p>Monitor your daily steps and stay active.</p>
+                </div>
+                <div class="feature">
+                    <h3>Calorie Monitoring</h3>
+                    <p>Track calories to maintain a balanced diet.</p>
+                </div>
+                <div class="feature">
+                    <h3>Sleep Insights</h3>
+                    <p>Analyze sleep patterns and improve rest.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- FOOTER SECTION -->
+<footer id="footer">
+    <div class="footer-top">
+        <div class="container">
+            <div class="row">
+                <!-- Footer Info -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-info">
+                        <h3>Fit Track</h3>
+                        <p>
+                            University of Agriculture Jail Road Faisalabad, 38000, Pakistan<br>
+                            <strong>Phone:</strong> +92 3451770157<br>
+                            <strong>Email:</strong> healthtracking@example.com
+                        </p>
+                        <div class="social-links mt-3">
+                            <a href="#"><i class="bx bx-facebook"></i></a>
+                            <a href="#"><i class="bx bx-instagram"></i></a>
+                            <a href="#"><i class="bx bx-twitter"></i></a>
+                            <a href="#"><i class="bx bx-skype"></i></a>
+                            <a href="#"><i class="bx bx-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Useful Links -->
+                <div class="col-lg-2 col-md-6 footer-links">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="about.html">About</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="features.html">Features</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="experts.html">Experts</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Our Services -->
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <h4>Our Features</h4>
+                    <ul>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Calorie Tracker</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Fitness Planner</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Nutritional Guidance</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Hydration Tracker</a></li>
+                        <li><i class="bx bx-chevron-right"></i> <a href="#">Step Counter</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="copyright">
+            &copy; Copyright <strong><span>Fit Track</span></strong>. All Rights Reserved.
+        </div>
+        <div class="credits">
+            Designed by <a href="#">ZA</a>
+
+
+
+</body>
+</html>

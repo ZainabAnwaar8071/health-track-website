@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Health Tracking</title>
+    <link rel="stylesheet" href="fp.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .header {
+            background-color: #4caf50;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 80%;
+            margin: 2rem auto;
+            max-width: 1200px;
+        }
+
+        .about-section {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .about-section h1 {
+            font-size: 2.5rem;
+            color: #4caf50;
+            margin-bottom: 1rem;
+        }
+
+        .about-section p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+        }
+
+        .feature {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1rem;
+            width: 30%;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .feature:hover {
+            transform: scale(1.05);
+        }
+
+        .feature h3 {
+            color: #4caf50;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature p {
+            color: #666;
+            font-size: 1rem;
+        }
+
+        .team {
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .team h2 {
+            color: #4caf50;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .team .team-members {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .team-member {
+            text-align: center;
+        }
+
+        .team-member img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .team-member h4 {
+            font-size: 1.2rem;
+            color: #333;
+            margin-top: 0.5rem;
+        }
+
+        .team-member p {
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* Footer Styling */
+        #footer {
+            background: #343a40;
+            color: #fff;
+            padding: 40px 0;
+        }
+
+        #footer h3, #footer h4 {
+            color: #fff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        #footer p {
+            margin: 0;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .footer-top {
+            padding: 40px 0;
+        }
+
+        .footer-info .social-links a {
+            color: #fff;
+            font-size: 18px;
+            margin-right: 10px;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+
+        .footer-info .social-links a:hover {
+            color: #eb5d5d;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li i {
+            color: #ff5722;
+            margin-right: 5px;
+        }
+
+        .footer-links ul li a {
+            text-decoration: none;
+            color: #ddd;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            color: #ff5722;
+        }
+
+        .footer-newsletter form {
+            margin-top: 20px;
+            display: flex;
+        }
+
+        .footer-newsletter input[type="email"] {
+            border: 1px solid #ddd;
+            padding: 5px;
+            flex: 1;
+        }
+
+        .footer-newsletter input[type="submit"] {
+            padding: 5px 20px;
+            background: #ff5722;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .footer-newsletter input[type="submit"]:hover {
+            background: #d63e3e;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+
+       
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>About Health Tracking</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="experts.html">Experts</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section class="about-section">
+            <h1>Our Mission</h1>
+            <p>
+                At Health Tracking, we aim to empower individuals to lead healthier lives through advanced tracking tools, personalized health insights, and a supportive community.
+            </p>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <h3>Personalized Health Insights</h3>
+                <p>
+                    Gain detailed insights about your health based on your data and lifestyle.
+                </p>
+            </div>
+            <div class="feature">
+                <h3>Goal Tracking</h3>
+                <p>
+                    Set and track your health goals, whether it's weight loss, fitness, or wellness improvement.
+                </p>
+            </div>
+            <div class="feature">
+                <h3>Community Support</h3>
+                <p>
+                    Connect with like-minded individuals and share your health journey.
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- FOOTER SECTION -->
+    <footer id="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <!-- Footer Info -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-info">
+                            <h3>Fit Track</h3>
+                            <p>
+                                University of Agriculture Jail Road Faisalabad, 38000, Pakistan<br>
+                                <strong>Phone:</strong> +92 3451770157<br>
+                                <strong>Email:</strong> healthtracking@example.com
+                            </p>
+                            <div class="social-links mt-3">
+                                <a href="#"><i class="bx bx-facebook"></i></a>
+                                <a href="#"><i class="bx bx-instagram"></i></a>
+                                <a href="#"><i class="bx bx-twitter"></i></a>
+                                <a href="#"><i class="bx bx-skype"></i></a>
+                                <a href="#"><i class="bx bx-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Useful Links -->
+                    <div class="col-lg-2 col-md-6 footer-links">
+                        <h4>Useful Links</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="about.html">About</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="features.html">Features</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="experts.html">Experts</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+    
+                    <!-- Our Services -->
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Our Services</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Calorie Tracker</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Fitness Planner</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Nutritional Guidance</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Hydration Tracker</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Step Counter</a></li>
+                        </ul>
+                    </div>
+    
+                    
+                </div>
+            </div>
+        </div>
+    
+        <div class="container">
+            <div class="copyright">
+                &copy; Copyright <strong><span>Fit Track</span></strong>. All Rights Reserved.
+            </div>
+            <div class="credits">
+                Designed by <a href="#">ZA</a>
+            </div>
+        </div>
+    </footer>
+    <!-- END OF FOOTER SECTION -->
+</body>
+</html>
+

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Health Tracker</title>
+    <link rel="stylesheet" href="fp.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: #2f6d91;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            background: #fff;
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2rem;
+            color: #2f6d91;
+        }
+        section p {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1rem;
+            color: #333;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .contact-card {
+            background: #e9f7fe;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            width: 300px;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .contact-card i {
+            font-size: 2.5rem;
+            color: #2f6d91;
+            margin-bottom: 10px;
+        }
+
+        .contact-card h4 {
+            margin: 10px 0;
+        }
+        .contact .mapouter {
+            margin-bottom: 40px;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 40px auto;
+        }
+
+        .contact-form form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            font-size: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #2f6d91;
+        }
+
+        .contact-form button {
+            background: #2f6d91;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: #25586c;
+        }
+
+        /* Footer Styling */
+        #footer {
+            background: #343a40;
+            color: #fff;
+            padding: 40px 0;
+        }
+
+        #footer h3, #footer h4 {
+            color: #fff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        #footer p {
+            margin: 0;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .footer-top {
+            padding: 40px 0;
+        }
+
+        .footer-info .social-links a {
+            color: #fff;
+            font-size: 18px;
+            margin-right: 10px;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+
+        .footer-info .social-links a:hover {
+            color: #eb5d5d;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li i {
+            color: #ff5722;
+            margin-right: 5px;
+        }
+
+        .footer-links ul li a {
+            text-decoration: none;
+            color: #ddd;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            color: #ff5722;
+        }
+
+        .footer-newsletter form {
+            margin-top: 20px;
+            display: flex;
+        }
+
+        .footer-newsletter input[type="email"] {
+            border: 1px solid #ddd;
+            padding: 5px;
+            flex: 1;
+        }
+
+        .footer-newsletter input[type="submit"] {
+            padding: 5px 20px;
+            background: #ff5722;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .footer-newsletter input[type="submit"]:hover {
+            background: #d63e3e;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+
+  
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="experts.html">Experts</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h2>Get in Touch</h2>
+            <p>We're here to help you on your journey to better health and fitness. Reach out to us with any questions, feedback, or support needs. Whether you're seeking advice or assistance, our team is just a message away!</p>
+
+            <div class="mapouter">
+                <div class="gmap_canvas">
+                    <iframe style="height:100%; width:100%; border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=university+of+Agricultural+Faisalabad+Pakistan&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"> allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-card">
+                    <i class="bi bi-geo-alt"></i>
+                    <h4>Location</h4>
+                    <p>University of Agriculture Jail Road Faisalabad, 38000, Pakistan</p>
+                </div>
+                <div class="contact-card">
+                    <i class="bi bi-envelope"></i>
+                    <h4>Email</h4>
+                    <p>healthtracking@example.com</p>
+                </div>
+                <div class="contact-card">
+                    <i class="bi bi-phone"></i>
+                    <h4>Phone</h4>
+                    <p>+92 345 1770157</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Send Us a Message</h2>
+            <div class="contact-form">
+                <form action="#" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER SECTION -->
+    <footer id="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <!-- Footer Info -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-info">
+                            <h3>Fit Track</h3>
+                            <p>
+                                University of Agriculture Jail Road Faisalabad, 38000, Pakistan<br>
+                                <strong>Phone:</strong> +92 3451770157<br>
+                                <strong>Email:</strong> healthtracking@example.com
+                            </p>
+                            <div class="social-links mt-3">
+                                <a href="#"><i class="bx bx-facebook"></i></a>
+                                <a href="#"><i class="bx bx-instagram"></i></a>
+                                <a href="#"><i class="bx bx-twitter"></i></a>
+                                <a href="#"><i class="bx bx-skype"></i></a>
+                                <a href="#"><i class="bx bx-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Useful Links -->
+                    <div class="col-lg-2 col-md-6 footer-links">
+                        <h4>Useful Links</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="about.html">About</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="features.html">Features</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="experts.html">Experts</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+    
+                    <!-- Our Services -->
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Our Services</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Calorie Tracker</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Fitness Planner</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Nutritional Guidance</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Hydration Tracker</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Step Counter</a></li>
+                        </ul>
+                    </div>
+    
+                    
+                </div>
+            </div>
+        </div>
+    
+        <div class="container">
+            <div class="copyright">
+                &copy; Copyright <strong><span>Fit Track</span></strong>. All Rights Reserved.
+            </div>
+            <div class="credits">
+                Designed by <a href="#">ZA</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- END OF FOOTER SECTION -->
+
+</body>
+</html>

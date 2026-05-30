@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Tracking Home</title>
+    <link rel="stylesheet" href="fp.css">
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(to right, #4caf50, #2196f3);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+.section-colorful .container{
+    text-align: center;
+}
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1rem;
+            font-weight: 500;
+        }
+
+        .hero {
+            background: url('image/s4.jpg') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            margin-bottom: 2rem;
+        }
+
+        .hero button {
+            background-color: #4caf50;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition:  0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #43a047;
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        /* Features Section */
+        .features {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .feature {
+            background-color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            flex: 1;
+        }
+
+        .feature h3 {
+            margin-bottom: 1rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: #f1f1f1;
+            padding: 3rem 1rem;
+        }
+
+        .testimonial-cards {
+            display: flex;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: white;
+            padding: 2rem;
+            width: 30%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            color: #777;
+        }
+
+        .testimonial-card h4 {
+            margin-top: 1rem;
+            color: #2196f3;
+        }
+
+        /* Stats Section */
+        .stats {
+            background-color: #2196f3;
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        .stat-box {
+            display: inline-block;
+            width: 20%;
+            margin: 0 2rem;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        /* Blog Section with Cards */
+        .blog-cards {
+            display: flex;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .blog-card {
+            background-color: white;
+            padding: 2rem;
+            width: 30%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .blog-card:hover {
+            transform: scale(1.05);
+        }
+
+        .blog-card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        /* Content Slider Section */
+        .slider {
+            overflow: hidden;
+            margin: 4rem 0;
+        }
+     
+        .slider-wrapper {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .slider-item {
+            flex: 1 0 100%;
+            padding: 1rem;
+            background-color: #e8f4f8;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .slider-item img{
+            margin-top:50px;
+        }
+
+        /* .slider-item img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+        } */
+
+        /* Footer Styling */
+        #footer {
+            background: #343a40;
+            color: #fff;
+            padding: 40px 0;
+        }
+
+        #footer h3,
+        #footer h4 {
+            color: #fff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        #footer p {
+            margin: 0;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .footer-top {
+            padding: 40px 0;
+        }
+
+        .footer-info .social-links a {
+            color: #fff;
+            font-size: 18px;
+            margin-right: 10px;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+
+        .footer-info .social-links a:hover {
+            color: #eb5d5d;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li i {
+            color: #ff5722;
+            margin-right: 5px;
+        }
+
+        .footer-links ul li a {
+            text-decoration: none;
+            color: #ddd;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            color: #ff5722;
+        }
+
+        .footer-newsletter form {
+            margin-top: 20px;
+            display: flex;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <h1>HealthTrack</h1>
+                <nav>
+                    <a href="home.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="features.html">Features</a>
+                    <a href="experts.html">Experts</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="container">
+            <h1>Track Your Health, Achieve Your Goals</h1>
+            <h3>Empower yourself to live a healthier and happier life.</h3>
+            <p>Every journey begins with a single step. Start today!</p>
+            <a href="http://localhost/website/contact.php"><button>Get Started</button></a>
+        </div>
+    </div>
+
+    <!-- Colorful Section -->
+    <section class="section-colorful">
+        <div class="container">
+            <h2>Our Vision for a Healthier You</h2>
+            <p>At HealthTrack, we're committed to helping you achieve optimal health by providing intuitive tools for fitness, diet, and wellness tracking. Embrace the future of health tracking today!</p>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <h2>Our Key Achievements</h2>
+            <div class="stat-box">10k+</div>
+            <p>Users Worldwide</p>
+            <div class="stat-box">5 million</div>
+            <p>Steps Tracked</p>
+            <div class="stat-box">100+</div>
+            <p>Experts Onboard</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Users Are Saying</h2>
+            <div class="testimonial-cards">
+                <div class="testimonial-card">
+                    <p>"HealthTrack helped me track my fitness goals and stay motivated every day!"</p>
+                    <h4>Sarah L.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"I never knew how important sleep was for my health. Thanks to the tracker, I sleep much better."</p>
+                    <h4>John D.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"With HealthTrack's calorie counting tool, I've reached my weight goals faster than I imagined."</p>
+                    <h4>Amy W.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <h2>Recent Blog Posts</h2>
+            <div class="blog-cards">
+                <div class="blog-card">
+                    <img src="image/a6.jpg" alt="Blog 1">
+                    <h3>5 Tips for Better Sleep</h3>
+                    <p>Learn how improving your sleep habits can boost your overall health.</p>
+                    <a href="https://www.youtube.com/watch?v=tmefMWAdAJw">Read More</a>
+                </div>
+                <div class="blog-card">
+                    <img src="image/a7.jpg" alt="Blog 2">
+                    <h3>Eating Right on the Go</h3>
+                    <p>Healthy snack ideas and tips for staying on track while traveling.</p>
+                    <a href="https://www.youtube.com/watch?v=VASQgi2IzbU">Read More</a>
+                </div>
+                <div class="blog-card">
+                    <img src="image/a8.jpg" alt="Blog 3">
+                    <h3>The Importance of Hydration</h3>
+                    <p>Understand the critical role hydration plays in maintaining a healthy lifestyle.</p>
+                    <a href="https://www.youtube.com/watch?v=0IPXXllKuUQ">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Slider Section -->
+    <section class="slider">
+        <div class="slider-wrapper">
+            <div class="slider-item">
+                <img src="image/a9.jpg" alt="Fitness Tracker" width="50%" height="200vh">
+                <h3>Fitness Tracker</h3>
+                <p>Track your daily activities and steps with ease.</p>
+            </div>
+            <div class="slider-item">
+                <img src="image/b1.jpg" alt="Nutrition Insights" width="50%" height="200vh">
+                <h3>Nutrition Insights</h3>
+                <p>Learn about your food habits and make healthier choices.</p>
+            </div>
+            <div class="slider-item">
+                <img src="image/b2.jpg" alt="Sleep Analyzer" width="50%" height="200vh">
+                <h3>Sleep Analyzer</h3>
+                <p>Improve your sleep quality with in-depth tracking.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-info">
+                            <h3>Fit Track</h3>
+                            <p>Address info.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">About</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-newsletter">
+                        <h4>Join Our Newsletter</h4>
+                        <form>
+                            <input type="email" placeholder="Your Email Address">
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2025 HealthTrack. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slider-item');
+        const totalSlides = slides.length;
+
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            document.querySelector('.slider-wrapper').style.transform = `translateX(-${currentSlide * 100}%)`;
+        }, 3000); 
+    </script>
+</body>
+
+</html>
